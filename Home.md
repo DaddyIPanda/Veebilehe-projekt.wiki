@@ -1,1 +1,1 @@
-Laadige alla ZIP-fail, seejärel pakkige see lahti ja klõpsake failil pealeht.html
+Laadige alla ZIP-fail, seejärel pakkige see lahti ja klõpsake failil index.html
