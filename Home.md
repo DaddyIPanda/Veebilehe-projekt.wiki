@@ -1,0 +1,1 @@
+Laadige alla ZIP-fail, seejärel pakkige see lahti ja klõpsake failil pealeht.html
