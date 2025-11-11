@@ -1,1 +1,0 @@
-Rühmatöö normid ja kokkulepped koostööks on üle vaadatud. Praegu kõik mis oli plaanis, see piisab
