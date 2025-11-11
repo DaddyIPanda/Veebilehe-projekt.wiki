@@ -1,5 +1,7 @@
 Rühmatöö normid ja kokkulepped koostööks on üle vaadatud. Praegu kõik mis oli plaanis, see piisab.
 
+Rühma liikmed: Nikita Jakovlev, Greteliis Kokk, Maria Elisa Vassiljeva
+
 Rühmatöö plaan (täiendatakse vastavalt kohtumiste tulemustele):
 
 | Vastutusala või funktsionaalsus | Tähtaeg | Ajakulu | Vastutav rühmaliige | Märkused |
@@ -35,3 +37,7 @@ Rühmatöö käitumisnormid:
 * Aitab vajadusel teisi.
 * On avatud tagasisidele ja parandusettepanekutele.
 * Aitab kaasa õiglasele tööjaotusele
+
+Kokkulepped:
+* Kui rühmaliige ei saa osaleda teatud põhjusel, siis muudame töö plaani. 
+* Kui rühmaliige ei võta osa rühmatööst ja sellest teisi rühmaliikmeid ei teavita, antakse sellest teada siin :[Rühmakaaslane ei osalenud rühmatöös? | Sissejuhatus erialasse (LTAT.03.002) | TÜ Moodle](https://moodle.ut.ee/mod/feedback/view.php?id=814541)
