@@ -1,5 +1,7 @@
 Rühmatöö normid ja kokkulepped koostööks on üle vaadatud. Praegu kõik mis oli plaanis, see piisab.
 
+Rühmatöö plaan (täiendatakse vastavalt kohtumiste tulemustele):
+
 | Vastutusala või funktsionaalsus | Tähtaeg | Ajakulu | Vastutav rühmaliige | Märkused |
 |----------------------------------|----------|----------|----------------------|-----------|
 | Rühmasisene infovahetus | pidev |  | Kõik | Infot vahetatakse Discordis + kohtume regulaarselt neljapäeval |
@@ -26,3 +28,10 @@ Rühmatöö normid ja kokkulepped koostööks on üle vaadatud. Praegu kõik mis
 | Kelle kodulehele leht läheb |  |  | Maria |  |
 | Kõik tähtajad < 3. detsember |  |  |  | Ajakulu summa: umbes 16 tundi liikme kohta (võib suureneda) |
 | Veebilehe aruanne iseseisvalt (deadline) | 15. detsember | 2h | Maria, Greteliis, Nikita | Iseseisev töö |
+
+Rühmatöö käitumisnormid:
+* On kohal rühma kohtumistel
+* Teeb oma osa tööst.
+* Aitab vajadusel teisi.
+* On avatud tagasisidele ja parandusettepanekutele.
+* Aitab kaasa õiglasele tööjaotusele
