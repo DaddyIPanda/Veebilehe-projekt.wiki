@@ -1,10 +1,10 @@
 Ülikooli projekt: veebilehe loomine
 
-Meie veebilehe eesmärk on koguda Tartu tudengitele parimad vaba aja veetmise võimalused, et ühest kohast leiaks kõik vajalikud kohad: mõnusad kohvikud, söögikohad, õppimispaigad, spordiklubid ja lõõgastumisvõimalused. Tahame, et see oleks lihtne ja kasulik eelkõige neile, kes on just Tartusse kolinud ja ei tunne linna veel hästi.
+Meie veebilehe eesmärk on koguda Tartu tudengitele parimad vaba aja veetmise võimalused, et ühest kohast leiaks kõik vajalik: mõnusad kohvikud, söögikohad, õppimispaigad, spordiklubid ja lõõgastumisvõimalused. Tahame, et see oleks lihtne ja kasulik eelkõige neile, kes on just Tartusse kolinud ja ei tunne linna veel hästi.
 
-Leht sisaldab erinevaid tudengitele huvipakkuvaid kohti koos lühikirjeldustega ja piltidega. Kui jõuame, võiks juurde panna ka kaardi ja näiteks võimaluse “laikida” või hinnata kohti. 
+Leht sisaldab erinevaid tudengitele huvipakkuvaid kohti koos lühikirjeldustega ja piltidega.
 
-Veebilehe ülesehitus on selline:
+Veebilehe ülesehitus:
 
 Pealeht:
 
