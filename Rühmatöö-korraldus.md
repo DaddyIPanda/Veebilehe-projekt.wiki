@@ -1,8 +1,6 @@
-Rühmatöö normid ja kokkulepped koostööks on üle vaadatud. Praegu kõik mis oli plaanis, see piisab.
-
 Rühma liikmed: Nikita Jakovlev, Greteliis Kokk, Maria Elisa Vassiljeva
 
-Rühmatöö plaan (täiendatakse vastavalt kohtumiste tulemustele):
+Tööjaotus:
 
 | Vastutusala või funktsionaalsus | Tähtaeg | Ajakulu | Vastutav rühmaliige | Märkused |
 |----------------------------------|----------|----------|----------------------|-----------|
