@@ -2,31 +2,32 @@ Rühma liikmed: Nikita Jakovlev, Greteliis Kokk, Maria Elisa Vassiljeva
 
 Tööjaotus:
 
-| Vastutusala / funktsionaalsus                                   | Tähtaeg        | Ajakulu            | Vastutaja                | Märkused                                            |
-|------------------------------------------------------------------|----------------|---------------------|---------------------------|------------------------------------------------------|
-| Rühmasisene infovahetus                                          | Pidev          | –                   | Kõik                      | Discord + regulaarsed neljapäevased kohtumised      |
-| Esialgse plaani koostamine                                       | 29. oktoober   | 2h                  | Maria                     | Kohtumine Discordis                                  |
-| Veebilehe plaan (deadline)                                       | 3. november    | –                   | Greteliis                 | Esitatud Moodles                                     |
-| GitHubi repositooriumi loomine ja liikmete lisamine              | 6. november    | 1h                  | Nikita                    | Kohtumine Deltas                                     |
-| Pealehe (index.html) loomine + esialgne navigatsiooniriba CSS    | 6. november    | 4h                  | Nikita                    | Kohtumine Deltas                                     |
-| Alamlehtede HTML failide loomine                                 | 6. november    | 4h                  | Greteliis                 | Kohtumine Deltas                                     |
-| CSS faili loomine + sidumine HTML-iga + valideerimine            | 9. november    | 5h                  | Maria                     | Kohtumine Deltas                                     |
-| Wiki loomine                                                     | 9. november    | –                   | Nikita                    | Iseseisev töö                                        |
-| Wiki täitmine (eesmärk, tiim, tööjaotus, plaan)                  | 9. november    | 1h                  | Maria                     | Iseseisev töö                                        |
-| Vahearuande esitamine (deadline)                                 | 10. november   | –                   | Maria                     | Esitatud repositooriumi link Moodles                 |
-| Koosolek (arutelu: vaja teha/parandada)                          | 13. november   | 1h                  | Nikita                    | Kõik liikmed osalesid                                |
-| Kohtade kirjelduste koostamine                                   | 16. november   | 2h/liige            | Kõik                      | Iseseisev töö                                        |
-| Koosolek (lõpuplaani koostamine)                                 | 16. november   | 2h                  | Greteliis                 | Kõik liikmed osalesid                                |
-| HTML alamlehtede sisu lõpetamine                                 | 25. november   | 5h                  | Greteliis                 | –                                                    |
-| Kujunduse ja värvilahenduse täiustamine + piltide lisamine       | 29. november   | 6h                  | Maria                     | –                                                    |
-| JavaScripti lisamine ja ühendamine HTML-iga                      | 30. november   | 4h                  | Nikita                    | –                                                    |
-| Pealehele kategooriate sektsiooni lisamine + valideerimine       | 30. november   | 3h                  | Maria                     | –                                                    |
-| Veebilehe üleslaadimine kodu.ut.ee serverisse                    | 30. november   | 1h                  | Maria                     | –                                                    |
-| Esitluse kuupäeva valimine                                       | –              | –                   | Kõik                      | –                                                    |
-| Veebileht valmis (deadline)                                      | 1. detsember   | –                   | Greteliis                 | Esitatud lingid veebilehele ja repositooriumile      |
-| GitHubis koodi haldamine                                         | –              | –                   | Nikita                    | –                                                    |
-| Veebilehe majutamine: kodu.ut.ee                                 | –              | –                   | Maria                     | https://kodu.ut.ee/~mariaelisa/Veebilehe-projekt/    |
-| Veebilehe aruanne (iseseisev)                                    | 15. detsember  | 2h                  | Maria, Greteliis, Nikita  | Iseseisev töö                                        
+| Vastutusala või funktsionaalsus                                  | Tähtaeg        | Ajakulu             | Vastutav rühmaliige      | Märkused                                       |
+|-------------------------------------------------------------------|----------------|----------------------|----------------------------|-------------------------------------------------|
+| Rühmasisene infovahetus                                           | pidev          |                      | Kõik                       | Infot vahetatakse Discordis + kohtume regulaarselt neljapäeval |
+| Esialgse plaani koostamine                                        | 29.oktoober    | 2h (kõik liikmed)    | Maria                      | Kohtumine Discordis                             |
+| Veebilehe plaan (deadline)                                        | 3.november     |                      | Greteliis                  | Esitatud moodles                                |
+| GitHub repositooriumi loomine ja liikmete lisamine                | 6.november     | 1h                   | Nikita                     | Kohtumine Deltas                                |
+| Pealehe (index.html) faili loomine + esialgne navigatsiooniriba CSS | 6.november   | 4h                   | Nikita                     | Kohtumine Deltas                                |
+| Alamlehtede HTML failide loomine                                  | 6. november    | 4h                   | Greteliis                  | Kohtumine Deltas                                |
+| CSS faili loomine ja sidumine HTML-iga, koodi valideerimine       | 9.november     | 5h                   | Maria                      | Kohtumine Deltas                                |
+| Wiki loomine                                                      | 9.november     |                      | Nikita                     | Iseseisev                                       |
+| Wiki täitmine (projekti eesmärk, tiim, tööjaotus, plaan)         | 9.november     | 1h                   | Maria                      | Iseseisev                                       |
+| Vahearuande esitamine (deadline)                                  | 10.november    |                      | Maria                      | Esitatud repositooriumi link (moodle)           |
+| Koosolek                                                          | 13. november   | 1h (kõik liikmed)    | Nikita                     | Arutame, mis on vaja veel teha/parandada        |
+| Kirjeldused kohtadele                                             | 16.november    | 2h (liikme peale)    | Kõik                       | Iseseisev töö                                   |
+| Koosolek                                                          | 16. november   | 2h (kõik liikmed)    | Greteliis                  | Koostame plaani, mida on vaja teha veebilehe lõpetamiseks |
+| HTML alamlehtede sisu                                             | 25. november   | 5h                   | Greteliis                  |                                                 |
+| Kujunduse ja värvilahenduse täiustamine (alamlehtede css) + Pildid | 29 . november | 6h                   | Maria                      |                                                 |
+| JavaScript ja selle sidumine HTML-iga                             | 30. november   | 4h                   | Nikita                     |                                                 |
+| Pealehele kategooriate sektsiooni lisamine + koodi valideerimine  | 30. november   | 3h                   | Maria                      |                                                 |
+| Kodulehe üleslaadimine kodu.ut.ee serverisse                     | 30.november    | 1h                   | Maria                      |                                                 |
+| Esitluse kuupäeva valimine                                        |                |                      | Kõik                       |                                                 |
+| Veebileht valmis (deadline)                                       | 1.detsember    |                      | Greteliis                  | Esitatud lingid veebilehele ja repositooriumile (moodle) |
+| Kelle githubis kood on                                            |                |                      | Nikita                     |                                                 |
+| Kelle kodulehele leht läheb                                       |                |                      | Maria (https://kodu.ut.ee/~mariaelisa/Veebilehe-projekt/index.html) | |
+| Kõik tähtajad < 3. detsember                                      |                |                      |                            | Ajakulu summa: 15 - 20 tundi inimese kohta      |
+| Veebilehe aruanne iseseisvalt (deadline)                          | 15.detsember   | 2h                   | Maria, Greteliis, Nikita   | iseseisev                                       
 
 Rühmatöö käitumisnormid:
 * On kohal rühma kohtumistel.
