@@ -25,7 +25,7 @@ Tööjaotus:
 | Esitluse kuupäeva valimine                                        |                |                       | Kõik                       |                                                                |
 | Veebileht valmis (deadline)                                       | 1. detsember   |                       | Greteliis                  | Esitatud lingid veebilehele ja repositooriumile (Moodle)       |
 | Kelle GitHubis kood on                                            |                |                       | Nikita                     |                                                                |
-| Kelle kodulehele leht läheb                                       |                |                       | Maria (https://kodu.ut.ee/~mariaelisa/Veebilehe-projekt/index.html) |                          |
+| Kelle kodulehele leht läheb                                       |                |                       | Maria                      | https://kodu.ut.ee/~mariaelisa/Veebilehe-projekt/index.html                         |
 | Kõik tähtajad < 3. detsember                                      | Ajakulu summa: 15–20 tundi inimese kohta |                       |                            |                        |
 | Veebilehe aruanne iseseisvalt (deadline)                          | 15. detsember  | 2h                    | Maria, Greteliis, Nikita   | Iseseisev                                                      |
 
