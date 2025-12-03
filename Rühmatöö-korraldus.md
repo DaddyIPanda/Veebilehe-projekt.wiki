@@ -29,11 +29,11 @@ Tööjaotus:
 | Veebilehe aruanne (iseseisev)                                    | 15. detsember  | 2h                  | Maria, Greteliis, Nikita  | Iseseisev töö                                        
 
 Rühmatöö käitumisnormid:
-* On kohal rühma kohtumistel
+* On kohal rühma kohtumistel.
 * Teeb oma osa tööst.
 * Aitab vajadusel teisi.
 * On avatud tagasisidele ja parandusettepanekutele.
-* Aitab kaasa õiglasele tööjaotusele
+* Aitab kaasa õiglasele tööjaotusele.
 
 Kokkulepped:
 * Kui rühmaliige ei saa osaleda teatud põhjusel, siis muudame töö plaani. 
