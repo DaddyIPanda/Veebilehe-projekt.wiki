@@ -2,7 +2,7 @@
 
 **Tiimiliikmed:** Nikita Jakovlev, Greteliis Kokk, Maria Elisa Vassiljeva
 
-Meie veebilehe eesmärk on koguda Tartu tudengitele parimad vaba aja veetmise võimalused, et ühest kohast leiaks kõik vajalik: mõnusad kohvikud, söögikohad, õppimispaigad, spordiklubid ja lõõgastumisvõimalused. Tahame, et see oleks lihtne ja kasulik eelkõige neile, kes on just Tartusse kolinud ja ei tunne linna veel hästi.
+Veebileht on loodud eesmärgiga koguda Tartu tudengitele parimad vaba aja veetmise võimalused, et ühest kohast leiaks kõik vajalik: mõnusad kohvikud, söögikohad, õppimispaigad, spordiklubid ja lõõgastumisvõimalused. Leht on mõeldud eelkõige neile, kes on Tartusse kolinud ja soovivad kiirelt linnaelu tundma õppida. 
 
 Leht sisaldab erinevaid tudengitele huvipakkuvaid kohti koos lühikirjeldustega ja piltidega.
 
