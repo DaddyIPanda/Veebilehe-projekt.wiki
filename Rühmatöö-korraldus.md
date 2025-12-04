@@ -21,7 +21,7 @@ Tööjaotus:
 | Kujunduse ja värvilahenduse täiustamine (alamlehtede CSS) + pildid | 29. november  | 6h                    | Maria                      |                                                                |
 | JavaScript ja selle sidumine HTML-iga                             | 30. november   | 4h                    | Nikita                     |                                                                |
 | Pealehele kategooriate sektsiooni lisamine + koodi valideerimine  | 30. november   | 3h                    | Maria                      |                                                                |
-| Kodulehe üleslaadimine kodu.ut.ee serverisse                      | 30. november   | 1h                    | Maria                      |                                                                |
+| Kodulehe üleslaadimine kodu.ut.ee serverisse + Wiki redakteerimine | 30. november   | 1h                    | Maria                      |                                                                |
 | Esitluse kuupäeva valimine                                        |                |                       | Kõik                       |                                                                |
 | Veebileht valmis (deadline)                                       | 1. detsember   |                       | Greteliis                  | Esitatud lingid veebilehele ja repositooriumile (Moodle)       |
 | Kelle GitHubis kood on                                            |                |                       | Nikita                     |                                                                |
